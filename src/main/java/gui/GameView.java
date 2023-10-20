@@ -3,6 +3,7 @@ package gui;
 import geometry.IntCoordinates;
 import javafx.animation.AnimationTimer;
 import javafx.scene.layout.Pane;
+import misc.Debug;
 import model.MazeState;
 import model.PacMan;
 
@@ -17,6 +18,7 @@ public class GameView {
     private final List<GraphicsUpdater> graphicsUpdaters;
 
     private void addGraphics(GraphicsUpdater updater) {
+        Debug.out("this is another time that we called the graphics add function" + updater.getNode());
         gameRoot.getChildren().add(updater.getNode());
         graphicsUpdaters.add(updater);
     }
