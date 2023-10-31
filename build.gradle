@@ -20,19 +20,34 @@ sourceSets {
             srcDirs = ['src']
         }
     }
-    test{
-        java{
-            srcDirs = ['tests']
-        }
-    }
 }
 dependencies {
     testCompile group: 'junit', name: 'junit', version: '5.10.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:4.8.1'
+    implementation 'org.junit.jupiter:junit-jupiter-api:5.5.1'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.8.1'
 }
 
 javafx {
     version = "17"
     modules = [ 'javafx.controls' ]
+}
+
+test{
+    useJUnitPlatform()
+    testLogging{
+        events "passed"
+    }
+}
+tasks.register('showDirs') {
+    def rootDir = project.rootDir
+    def reportsDir = project.reporting.baseDirectory
+    def testResultsDir = project.java.testResultsDir
+
+    doLast {
+        logger.quiet(rootDir.toPath().relativize(reportsDir.get().asFile.toPath()).toString())
+        logger.quiet(rootDir.toPath().relativize(testResultsDir.get().asFile.toPath()).toString())
+    }
 }
 
 mainClassName = 'gui.App'
