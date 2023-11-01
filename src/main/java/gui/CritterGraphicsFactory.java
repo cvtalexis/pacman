@@ -1,12 +1,12 @@
-package gui;
+package main.java.gui;
 
 import javafx.scene.Node;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
-import model.Critter;
-import model.Ghost;
-import model.MazeState;
-import model.PacMan;
+import main.java.model.Critter;
+import main.java.model.Ghost;
+import main.java.model.MazeState;
+import main.java.model.PacMan;
 
 
 public final class CritterGraphicsFactory {

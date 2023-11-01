@@ -1,15 +1,15 @@
-package model;
+package main.java.model;
 
-import config.Cell;
-import config.MazeConfig;
-import geometry.IntCoordinates;
-import geometry.RealCoordinates;
+import main.java.config.Cell;
+import main.java.config.MazeConfig;
+import main.java.geometry.IntCoordinates;
+import main.java.geometry.RealCoordinates;
 
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import static model.Ghost.*;
+import static main.java.model.Ghost.*;
 
 import javax.sound.sampled.AudioInputStream;
 import javax.sound.sampled.AudioSystem;

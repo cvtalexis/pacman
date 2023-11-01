@@ -1,6 +1,6 @@
-package misc;
+package main.java.misc;
 
-import config.Cell;
+import main.java.config.Cell;
 public class Debug {
     public static void out(String message) {
         // comment this out if you do not want to see the debug messages

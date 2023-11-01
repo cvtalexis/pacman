@@ -1,8 +1,8 @@
-package gui;
+package main.java.gui;
 
-import model.Direction;
-import model.MazeState;
-import model.PacMan;
+import main.java.model.Direction;
+import main.java.model.MazeState;
+import main.java.model.PacMan;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 public class PacmanController {

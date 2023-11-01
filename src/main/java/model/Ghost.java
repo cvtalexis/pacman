@@ -1,6 +1,6 @@
-package model;
+package main.java.model;
 
-import geometry.RealCoordinates;
+import main.java.geometry.RealCoordinates;
 
 public enum Ghost implements Critter {
     BLINKY, INKY, PINKY, CLYDE;

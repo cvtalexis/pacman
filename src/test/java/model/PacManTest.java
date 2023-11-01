@@ -2,7 +2,6 @@ package model;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
-
 import org.junit.jupiter.api.DisplayName;
 
 public class PacManTest {
@@ -14,6 +13,13 @@ public class PacManTest {
         
         System.out.println("Hello Wordl");
         assertEquals(0,0); // should be false, should not pass test.
+    }
+
+    @Test
+    @DisplayName("Pacman getEnergized() returns correct type")
+    void pacmanInit(){
+        var result = main.java.model.PacMan.isEnergized();
+        assertEquals(false,result);
     }
     
 }

@@ -1,12 +1,12 @@
-package model;
+package main.java.model;
 
 import java.util.Random;
-import config.MazeConfig;
-import geometry.RealCoordinates;
-import misc.Debug;
+import main.java.config.MazeConfig;
+import main.java.geometry.RealCoordinates;
+import main.java.misc.Debug;
 
 import java.util.List;
-import config.Cell;
+import main.java.config.Cell;
 
 // import misc.Debug;
 

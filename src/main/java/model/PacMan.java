@@ -1,9 +1,9 @@
-package model;
+package main.java.model;
 
-import config.Cell;
-import geometry.IntCoordinates;
+import main.java.config.Cell;
+import main.java.geometry.IntCoordinates;
 import java.util.Timer;
-import geometry.RealCoordinates;
+import main.java.geometry.RealCoordinates;
 // import misc.Debug;
 
 import java.util.TimerTask;

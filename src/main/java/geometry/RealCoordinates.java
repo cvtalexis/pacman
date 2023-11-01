@@ -1,4 +1,4 @@
-package geometry;
+package main.java.geometry;
 
 import java.util.HashSet;
 import java.util.List;

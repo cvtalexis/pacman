@@ -1,10 +1,10 @@
-package config;
+package main.java.config;
 
-import geometry.IntCoordinates;
-import misc.Debug;
+import main.java.geometry.IntCoordinates;
+import main.java.misc.Debug;
 
-import static config.Cell.*;
-import static config.Cell.Content.*;
+import static main.java.config.Cell.*;
+import static main.java.config.Cell.Content.*;
 
 // Import the File class
 import java.io.File;

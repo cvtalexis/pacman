@@ -1,11 +1,11 @@
-package gui;
+package main.java.gui;
 
-import geometry.IntCoordinates;
+import main.java.geometry.IntCoordinates;
 import javafx.animation.AnimationTimer;
 import javafx.scene.layout.Pane;
-import misc.Debug;
-import model.MazeState;
-import model.PacMan;
+import main.java.misc.Debug;
+import main.java.model.MazeState;
+import main.java.model.PacMan;
 
 import java.util.ArrayList;
 import java.util.List;

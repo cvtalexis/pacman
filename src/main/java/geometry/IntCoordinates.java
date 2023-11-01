@@ -1,4 +1,4 @@
-package geometry;
+package main.java.geometry;
 
 public record IntCoordinates(int x, int y) {
 

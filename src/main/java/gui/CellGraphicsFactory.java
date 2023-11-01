@@ -1,14 +1,14 @@
-package gui;
+package main.java.gui;
 
-import config.Cell;
-import geometry.IntCoordinates;
-import geometry.RealCoordinates;
+import main.java.config.Cell;
+import main.java.geometry.IntCoordinates;
+import main.java.geometry.RealCoordinates;
 import javafx.scene.Group;
 import javafx.scene.Node;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.Circle;
 import javafx.scene.shape.Rectangle;
-import model.MazeState;
+import main.java.model.MazeState;
 
 
 public class CellGraphicsFactory {
