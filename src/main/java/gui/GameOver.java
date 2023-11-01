@@ -1,17 +1,17 @@
-package gui;
+package main.java.gui;
 
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 
-import geometry.IntCoordinates;
+import main.java.geometry.IntCoordinates;
 import javafx.geometry.Pos;
 import javafx.scene.Node;
 import javafx.scene.control.Label;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.scene.text.Font;
-import model.MazeState;
+import main.java.model.MazeState;
 
 public class GameOver {
 

@@ -1,10 +1,10 @@
-package gui;
+package main.java.gui;
 
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 
-import geometry.IntCoordinates;
+import main.java.geometry.IntCoordinates;
 import javafx.scene.Node;
 import javafx.scene.control.Label;
 import javafx.scene.layout.Border;
@@ -15,7 +15,7 @@ import javafx.scene.layout.CornerRadii;
 import javafx.scene.layout.HBox;
 import javafx.scene.paint.Color;
 import javafx.scene.text.Font;
-import model.MazeState;
+import main.java.model.MazeState;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 

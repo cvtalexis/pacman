@@ -1,4 +1,4 @@
-package config;
+package main.java.config;
 
 // public record Cell(boolean northWall, boolean eastWall, boolean southWall, boolean westWall, Cell.Content initialContent) {
 public record Cell(Cell.Content initialContent) {

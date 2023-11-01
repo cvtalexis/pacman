@@ -1,4 +1,4 @@
-package gui;
+package main.java.gui;
 
 import java.io.File;
 import javax.sound.sampled.AudioInputStream;

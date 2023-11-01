@@ -1,12 +1,11 @@
-package gui;
+package main.java.gui;
 
 import javafx.geometry.Rectangle2D;
 import javafx.scene.Node;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 
-import model.*;
-
+import main.java.model.*;
 
 public final class CritterGraphicsFactory {
     private final double scale;

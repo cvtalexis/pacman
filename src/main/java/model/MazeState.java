@@ -1,15 +1,16 @@
-package model;
+package main.java.model;
 
-import config.Cell;
-import config.MazeConfig;
-import geometry.IntCoordinates;
-import geometry.RealCoordinates;
+import main.java.config.Cell;
+import main.java.config.MazeConfig;
+import main.java.gui.Music;
+import main.java.geometry.IntCoordinates;
+import main.java.geometry.RealCoordinates;
 
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import static model.Ghost.*;
+import static main.java.model.Ghost.*;
 
 public final class MazeState {
     private static MazeConfig config;
@@ -169,7 +170,7 @@ public final class MazeState {
                     if (!PacMan.INSTANCE.isStartedDeathAni())
                         PacMan.INSTANCE.setDying(true);
                         resetCritters();
-                        gui.Music.music_death();
+                        Music.music_death();
                     playerLost();
                     
                     return;
@@ -205,7 +206,7 @@ public final class MazeState {
 
     public static void addScore(int increment) {
         score += increment;
-        gui.Music.music_score(); //lorsque le score++ lance le music score
+        Music.music_score(); //lorsque le score++ lance le music score
     }
 
 
@@ -213,8 +214,8 @@ public final class MazeState {
         if (!PacMan.INSTANCE.getIsDying()) {
             lives--;
             if (lives == 0) {
-                gui.Music.stopBackgroundMusic(); // lorsqu'on a plus de vie, on arrête le bgm
-                gui.Music.music_gameover(); // Et on lance le music de game over 
+                Music.stopBackgroundMusic(); // lorsqu'on a plus de vie, on arrête le bgm
+                Music.music_gameover(); // Et on lance le music de game over 
                 gameEnded = true; //Le joueur n'a plus de vie, la partie est terminée.
             }
             PacMan.INSTANCE.setStartedDeathAni(false);

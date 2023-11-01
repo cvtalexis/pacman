@@ -1,6 +1,6 @@
-package model;
+package main.java.model;
 
-import geometry.RealCoordinates;
+import main.java.geometry.RealCoordinates;
 
 // Critter seems to be the main class used for any object that moves around in the maze with the pac-man
 public sealed interface Critter permits Ghost, PacMan {

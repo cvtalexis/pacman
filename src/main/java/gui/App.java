@@ -1,14 +1,14 @@
-package gui;
+package main.java.gui;
 
 //inspiré grandement par 
 //https://github.com/AlmasB/FXTutorials/blob/
 //master/src/main/java/com/almasb/tutorial4/GameMenuDemo.java
-import model.*;
+import main.java.model.*;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
-import config.MazeConfig;
+import main.java.config.MazeConfig;
 
 import java.io.InputStream;
 import java.nio.file.Files;
@@ -32,6 +32,8 @@ import javafx.scene.input.KeyCode;
 import javafx.scene.text.Font;
 import javafx.scene.control.*;
 
+import main.java.model.ClydeController;
+import main.java.model.MazeState;
 
 public class App extends Application {
 
