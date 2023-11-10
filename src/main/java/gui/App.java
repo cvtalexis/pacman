@@ -31,7 +31,6 @@ import javafx.util.Duration;
 import javafx.scene.input.KeyCode;
 import javafx.scene.text.Font;
 import javafx.scene.control.*;
-
 import main.java.model.ClydeController;
 import main.java.model.MazeState;
 

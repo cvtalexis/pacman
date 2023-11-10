@@ -2,15 +2,25 @@ package main.java.model;
 
 import main.java.config.Cell;
 import main.java.config.MazeConfig;
-import main.java.gui.Music;
 import main.java.geometry.IntCoordinates;
 import main.java.geometry.RealCoordinates;
+import main.java.gui.Music;
 
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
 import static main.java.model.Ghost.*;
+
+import javax.sound.sampled.AudioInputStream;
+import javax.sound.sampled.AudioSystem;
+import javax.sound.sampled.Clip;
+import javax.sound.sampled.FloatControl;
+
+import java.io.File;
+
+//import javafx.scene.media.Media;
+//import javafx.scene.media.MediaPlayer;
 
 public final class MazeState {
     private static MazeConfig config;

@@ -1,7 +1,6 @@
 package main.java.model;
 
 import main.java.config.Cell;
-import main.java.geometry.IntCoordinates;
 import java.util.Timer;
 import main.java.geometry.RealCoordinates;
 // import misc.Debug;
@@ -122,17 +121,7 @@ public final class PacMan implements Critter {
     }
 
 
-    // this function is just if you need it, not currently used I believe
-    public static void setEnergized(boolean e){
-        energized = e;
-    }
-
-
-<<<<<<< HEAD
-    public void update(long deltaT){ //I moved what is related directly to Pacman
-=======
-    public void update(){ 
->>>>>>> 1379d45 (added another testFile and added a test to it, I also fixed the issue where pacman's energized state wouldn't be reset when he ate another energizer while already energized)
+    public void update(long deltaT){ 
         var pacPos = INSTANCE.getPos().round();
         if (!MazeState.getGridState()[pacPos.y()][pacPos.x()] && !MazeState.allPointsCollected()) {
             if (MazeState.getConfig().getCell(pacPos).initialContent() == Cell.Content.DOT) {
@@ -172,23 +161,26 @@ public final class PacMan implements Critter {
     public void setStartedDeathAni(boolean deathAni) {
         this.startedDeathAni = deathAni;
     }
-    private static TimerTask pacmanTimer = new TimerTask() {
-
-                @Override
-                public void run() {
-                    // Debug.out("started timer");
-                    try{
-                        for (int i = 0; i < 10; i++){
-                            Thread.sleep(1);
-                        } setEnergized(false);
-                    } catch (InterruptedException e) {
-                        System.out.println("ERROR --> the timer for the energizer went wrong , got an intrerruptedException error)");
-                    }
-                }
-            };
+                
+    static TimerTask pacmanTimer = new TimerTask() {
+        @Override
+        public void run() {
+            // Debug.out("started timer");
+            try{
+                for (int i = 0; i < 10; i++){
+                    Thread.sleep(1);
+                } setEnergized(false);
+            } catch (InterruptedException e) {
+                System.out.println("ERROR --> the timer for the energizer went wrong , got an intrerruptedException error)");
+            }
+        };
+    };
+    public static void setEnergized(boolean e){
+        energized = e;
+    }
     public static void setEnergized() {
         if (!energized){
-        setEnergized(true);
+        setEnergized();
         
         timer.schedule(pacmanTimer, 10000);
         // timer's second argument is in milliseconds, s 1000 ms = 1s
@@ -198,5 +190,5 @@ public final class PacMan implements Critter {
             timer.schedule(pacmanTimer, 10000);
         };
     }
-
+    
 }

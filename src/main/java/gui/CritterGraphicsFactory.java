@@ -4,6 +4,10 @@ import javafx.geometry.Rectangle2D;
 import javafx.scene.Node;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
+import main.java.model.Critter;
+import main.java.model.Ghost;
+import main.java.model.MazeState;
+import main.java.model.PacMan;
 
 import main.java.model.*;
 
