@@ -21,5 +21,4 @@ public class PacManTest {
         var result = main.java.model.PacMan.isEnergized();
         assertEquals(false,result);
     }
-    
 }
