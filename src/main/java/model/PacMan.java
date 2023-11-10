@@ -27,6 +27,11 @@ public final class PacMan implements Critter {
     private PacMan(String name){
         this.name=name;
     }
+    
+    /** 
+     * @param name
+     * @return PacMan
+     */
     public PacMan getInstance(String name){
         INSTANCE=new PacMan(name);
         return INSTANCE;
@@ -79,15 +84,15 @@ public final class PacMan implements Critter {
         return energized;
     }
 
+
     // this function is just if you need it, not currently used I believe
     public static void setEnergized(boolean e){
         energized = e;
     }
 
 
-    public void update(){ //I moved what is related directly to Pacman
+    public void update(){ 
         var pacPos = INSTANCE.getPos().round();
-        // Debug.out(config.getCell(new IntCoordinates(pacPos.y(), pacPos.x())).toString());
         if (!MazeState.getGridState()[pacPos.y()][pacPos.x()] && !MazeState.allPointsCollected()) {
             if (MazeState.getConfig().getCell(new IntCoordinates(pacPos.y(), pacPos.x())).initialContent() == Cell.Content.DOT) {
                 MazeState.addScore(1);
@@ -99,31 +104,31 @@ public final class PacMan implements Critter {
             MazeState.getGridState()[pacPos.y()][pacPos.x()] = true;
         }
     }
-    public static void setEnergized() {
+    private static TimerTask pacmanTimer = new TimerTask() {
 
-        // function will now no longer take a boolean,
-        //  but suppose that we always want to "energize" pacman rather than de-energize him
+                @Override
+                public void run() {
+                    // Debug.out("started timer");
+                    try{
+                        for (int i = 0; i < 10; i++){
+                            Thread.sleep(1);
+                        } setEnergized(false);
+                    } catch (InterruptedException e) {
+                        System.out.println("ERROR --> the timer for the energizer went wrong , got an intrerruptedException error)");
+                    }
+                }
+            };
+    public static void setEnergized() {
         if (!energized){
         setEnergized(true);
-        timer.schedule(new TimerTask() {
-
-            @Override
-            public void run() {
-                // Debug.out("started timer");
-                try{
-                    // not sure what the thread.sleep does, since the timing is done via the timer.schedule command, but it works.
-                    for (int i = 0; i < 10; i++){
-                        Thread.sleep(0);
-                    } setEnergized(false);
-                } catch (InterruptedException e) {
-                    // e.printStackTrace();
-                    System.out.println("oh no, anyway.... (the timer for the energizer went wrong , got an intrerruptedException error)");
-                }
-            }
-        }, 10000);
+        
+        timer.schedule(pacmanTimer, 10000);
         // timer's second argument is in milliseconds, s 1000 ms = 1s
-        // setEnergized(false);
-       } else System.out.println("already energized, chill out pls");
+       } else{ 
+        // Pacman has eaten another energizer before the last one wore off, restarting timer.
+            pacmanTimer.cancel();
+            timer.schedule(pacmanTimer, 10000);
+        };
     }
 
 }
