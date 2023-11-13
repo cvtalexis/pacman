@@ -7,5 +7,5 @@ build-job:
 test:
   stage: test
   script:
-    - apt-get install -y openjdk-8-jdk
+    - apk add openjdk-8-jdk
     - ./gradlew test
