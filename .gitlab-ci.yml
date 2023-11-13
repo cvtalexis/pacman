@@ -1,3 +1,4 @@
+image: alpine:latest
 build-job:
   stage: build
   script:
@@ -6,5 +7,5 @@ build-job:
 test:
   stage: test
   script:
-    - apt install default-jdk
+    - apt-get install -y openjdk-8-jdk
     - ./gradlew test
