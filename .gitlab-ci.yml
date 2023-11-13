@@ -6,5 +6,5 @@ build-job:
 test:
   stage: test
   script:
-    - sudo apt install default-jdk
+    - apt install default-jdk
     - ./gradlew test
