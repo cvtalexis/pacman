@@ -15,8 +15,8 @@ public final class PacMan implements Critter {
     private Direction direction = Direction.NONE;
     private Direction nextDirection = Direction.NONE;
     private RealCoordinates pos;
-    private static boolean energized;
-    private static boolean almostNormal;
+    private static boolean energized = false;
+    private static boolean almostNormal = false;
     private static final long ENERGIZED_DURATION = 10000; // the energized duration is 10 seconds (timer is in milliseconds)
     private static final long ALMOST_NORMAL_DURATION = 2000; // the ghost flashing animation should last 2 seconds
     private static Timer timer = new Timer("timer", true);
