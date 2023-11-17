@@ -170,20 +170,12 @@ public final class PacMan implements Critter {
         //  but suppose that we always want to "energize" pacman rather than de-energize him
         if (!energized){
         setEnergized(true);
+        // this function set to true the boolean energized, and set to false 10 seconds after
         timer.schedule(new TimerTask() {
 
             @Override
             public void run() {
-                // Debug.out("started timer");
-                try{
-                    // not sure what the thread.sleep does, since the timing is done via the timer.schedule command, but it works.
-                    for (int i = 0; i < 10; i++){
-                        Thread.sleep(0);
-                    } setEnergized(false);
-                } catch (InterruptedException e) {
-                    // e.printStackTrace();
-                    System.out.println("oh no, anyway.... (the timer for the energizer went wrong , got an intrerruptedException error)");
-                }
+                setEnergized(false);
             }
         }, 10000);
         // timer's second argument is in milliseconds, s 1000 ms = 1s
