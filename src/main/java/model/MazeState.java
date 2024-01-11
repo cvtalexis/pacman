@@ -86,6 +86,10 @@ public final class MazeState {
         return critters;
     }
 
+    public static Map<Critter, RealCoordinates> getInitialPos(){
+        return initialPos; // get it for the reset ghost positions function
+    }
+
     public double getWidth() {
         return width;
     }
