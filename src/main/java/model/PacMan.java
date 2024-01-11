@@ -168,6 +168,10 @@ public final class PacMan implements Critter {
         if(MazeState.getFruitsGridState()[pacPos.y()][pacPos.x()] && !MazeState.allPointsCollected()){
             MazeState.addScore(MazeState.getFruit(MazeState.id).getPoints());
             MazeState.getFruitsGridState()[pacPos.y()][pacPos.x()] = false;
+        }
+        if(MazeState.getBonusGridState()[pacPos.y()][pacPos.x()] && !MazeState.allPointsCollected()){
+            MazeState.addScore(100);
+            MazeState.getBonusGridState()[pacPos.y()][pacPos.x()] = false;
             bonusRandomAction();
         }
         if (this.isDying) {
