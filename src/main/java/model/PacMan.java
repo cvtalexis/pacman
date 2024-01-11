@@ -258,8 +258,8 @@ public final class PacMan implements Critter {
     public void teleport(Critter critter){
         boolean w = false;
         while(!w){
-            int x = random.nextInt(21);
-            int y = random.nextInt(21);
+            int x = random.nextInt(2, 19); // make sure it is not teleporting out of the walls
+            int y = random.nextInt(2, 19);
             if(MazeState.getConfig().getCell(new RealCoordinates(x, y).round()).initialContent() != Cell.Content.WALL){
                 critter.setPos(new RealCoordinates(x, y));
                 w = true;
