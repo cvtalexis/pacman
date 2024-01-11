@@ -68,9 +68,9 @@ public final class MazeState {
         id = 0;
         fruits = new ArrayList<>();
         fruits.add(new Fruit("cherry", 100, 1000));
-        fruits.add(new Fruit("strawberry", 300, 2500));
-        fruits.add(new Fruit("orange", 500, 5000));
-        fruits.add(new Fruit("apple", 700, 7000));
+        fruits.add(new Fruit("strawberry", 300, 2000));
+        fruits.add(new Fruit("orange", 500, 3000));
+        fruits.add(new Fruit("apple", 700, 5000));
         fruits.add(new Fruit("melon", 1000, 10000));
         fruits.add(new Fruit("galaxian", 2000, 25000));
         fruits.add(new Fruit("bell", 3000, 50000));
